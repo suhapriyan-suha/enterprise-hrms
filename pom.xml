@@ -36,6 +36,8 @@
         <!-- Example:
         <module>services/employee-service</module>
         -->
+
+        <module>services/employee-service</module>
     </modules>
 
     <!-- Dependency versions shared across modules can be added later -->
